@@ -47,3 +47,26 @@ po/*~
 
 # RStudio Connect folder
 rsconnect/
+
+# Dados e planilhas confidenciais de campo
+*.csv
+*.xlsx
+*.xls
+*.tsv
+data/
+dados/
+
+# Arquivos SIG / GIS confidenciais
+*.shp
+*.shx
+*.dbf
+*.prj
+*.kml
+*.kmz
+
+# Variaveis de ambiente e segredos
+.env
+*.log
+.DS_Store
+Thumbs.db
+
